@@ -9,6 +9,41 @@
 
 > **Canonical public reference.** This repository documents CoreX Capital AI's white-label brokerage infrastructure, supporting technology and related AI/control capabilities for enterprise evaluation. Proprietary source code, production credentials, model weights, internal datasets, private infrastructure, execution logic and licensed third-party source are intentionally excluded.
 
+## Corporate registration and transparency
+
+**COREX CAPITAL AI LTD** is a private company limited by shares, incorporated in England and Wales on 9 December 2026. Its business is technology development, software publishing, IT consultancy and data infrastructure.
+
+| Corporate detail | Official information |
+| --- | --- |
+| Registered legal name | COREX CAPITAL AI LTD |
+| Company number | 17626543 |
+| Incorporation date | 9 December 2026 |
+| Jurisdiction | England and Wales, United Kingdom |
+| Registered office | Office 521, Unit 5, 399–405 Oxford Street, Mayfair, London, W1C 2BU, United Kingdom |
+| Official website | [corexcapitalai.com](https://corexcapitalai.com/) |
+| Corporate contact | [admin@corexcapitalai.com](mailto:admin@corexcapitalai.com) |
+| Official company record | [Companies House — 17626543](https://find-and-update.company-information.service.gov.uk/company/17626543) |
+
+**Registered SIC activities**
+
+| SIC code | Activity |
+| --- | --- |
+| 62012 | Business and domestic software development |
+| 58290 | Other software publishing |
+| 62020 | Information technology consultancy activities |
+| 63110 | Data processing, hosting and related activities |
+
+### Business and regulatory boundary
+
+CoreX Capital AI LTD is a technology and software provider, not a financial institution or brokerage operator. It does not accept or hold trading deposits, manage or have custody of client funds, or act as a counterparty to trading transactions. White-label technology customers operate their own businesses and are responsible for their own applicable regulatory obligations. Company registration and SIC codes establish corporate identity and declared activities; they do not constitute financial-services authorisation.
+
+### Independent security information
+
+- [VirusTotal — domain security report](https://www.virustotal.com/gui/domain/corexcapitalai.com)
+- [Official company information in the public portal](https://corexcapitalai.github.io/CoreX-Capital-AI/about.html#corporate-registration)
+
+The security report is a third-party technical assessment, not a certification, commercial endorsement or guarantee. Its results can change over time.
+
 ## Live public portal
 
 **https://corexcapitalai.github.io/CoreX-Capital-AI/**
@@ -155,4 +190,4 @@ This repository is informational. It is not a production trading system, investm
 
 ---
 
-Copyright © 2026 CoreX Capital AI. All rights reserved.
+Copyright © 2026 COREX CAPITAL AI LTD. All rights reserved.
