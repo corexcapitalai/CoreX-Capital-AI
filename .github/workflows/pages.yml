@@ -192,8 +192,10 @@ jobs:
             sleep 0.25
           done
 
-          grep -Fq '<title>CoreX Capital AI — Institutional AI & Financial Infrastructure</title>' /tmp/corex-index.html
-          grep -Fq 'One financial technology ecosystem.' /tmp/corex-index.html
+          grep -Fq '<title>CoreX Capital AI — White-Label Brokerage Infrastructure & AI</title>' /tmp/corex-index.html
+          grep -Fq 'White-label brokerage infrastructure.' /tmp/corex-index.html
+          grep -Fq '17626543' /tmp/corex-index.html
+          grep -Fq 'https://find-and-update.company-information.service.gov.uk/company/17626543' /tmp/corex-index.html
 
           declare -A checks=(
             [signal-ai.html]='CoreX Signal AI'
@@ -210,6 +212,8 @@ jobs:
             curl --fail --silent "http://127.0.0.1:8080/${page}" > "$output"
             test -s "$output"
             grep -Fq "${checks[$page]}" "$output"
+            grep -Fq '17626543' "$output"
+            grep -Fq 'https://find-and-update.company-information.service.gov.uk/company/17626543' "$output"
           done
 
           curl --fail --silent http://127.0.0.1:8080/styles.css > /dev/null
