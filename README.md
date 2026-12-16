@@ -1,4 +1,6 @@
-# CoreX Capital AI — White-Label Brokerage Infrastructure
+# CoreX Capital AI LTD — Official Corporate & Technology Repository
+
+**UK company number 17626543 · Incorporated in England and Wales on 9 December 2026.** [Verify company registration at Companies House](https://find-and-update.company-information.service.gov.uk/company/17626543).
 
 [![Public portal](https://img.shields.io/badge/Public%20Portal-GitHub%20Pages-0f766e?style=flat-square)](https://corexcapitalai.github.io/CoreX-Capital-AI/)
 [![Portal validation](https://github.com/corexcapitalai/CoreX-Capital-AI/actions/workflows/pages.yml/badge.svg)](https://github.com/corexcapitalai/CoreX-Capital-AI/actions/workflows/pages.yml)
